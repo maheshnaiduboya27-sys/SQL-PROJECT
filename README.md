@@ -17,27 +17,51 @@ TOOLS AND TECHNOLOGY USED :
 TABLES : Brand,Categories,Products,Customers,Orders,Order_Items,Stores,Staffs,Stocks
 
 Sales Insights
+
   -Identified the top 10 most expensive bike products.
+  
   -Analyzed products priced above and below specific price ranges.
+  
   -Calculated the average, maximum, and minimum product prices.
+  
   -Generated revenue by product using sales transaction data.
+  
 Customer Insights
+
   -Identified customers located in California.
+  
   -Found customers who placed orders.
+  
   -Identified customers who never placed any orders.
+  
   -Analyzed customer distribution across different states.
+  
 Product Insights
+
   -Identified Trek brand products.
+  
   -Counted the number of products available for each brand.
+  
   -Counted products available in each category.
+  
   -Calculated average product price by brand.
+  
 Inventory Insights
+
   -Calculated the total stock available across all stores.
+  
   -Analyzed inventory using the Stocks table.
+  
 Business Performance Insights
+
   -Displayed complete order details by combining Customers, Orders, Stores, and Staff tables.
+  
   -Generated revenue reports using SQL JOIN operations.
+  
   -Ranked products based on price using Window Functions.
+  
   -Compared current product prices with previous and next prices using LAG() and LEAD().
+  
   -Created reusable database views for customer information.
+  
   -Improved query performance using indexes.
